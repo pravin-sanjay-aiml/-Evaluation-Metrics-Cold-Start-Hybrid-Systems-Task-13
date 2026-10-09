@@ -1,0 +1,17 @@
+{
+  "phase": "phase8",
+  "title": "Phase 8 - A/B test design",
+  "data_source": "SYNTHETIC fallback data (real MovieLens not found)",
+  "is_synthetic": true,
+  "saved_at": "2026-10-09 13:48:55",
+  "metrics": {
+    "design_document_written": true,
+    "assumed_baseline_ctr": 0.05,
+    "users_needed_per_arm_for_5pct_relative_lift": 122121,
+    "users_needed_per_arm_for_10pct_relative_lift": 31231,
+    "simulated_z_statistic": 3.6595599304342707,
+    "simulated_p_value": 0.0002526487527643173,
+    "test_chosen": "two-proportion Z-test (primary); Welch t-test (guardrail)",
+    "n_guardrail_metrics": 4
+  }
+}

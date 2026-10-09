@@ -1,0 +1,19 @@
+{
+  "phase": "phase1",
+  "title": "Phase 1 - Data splitting",
+  "data_source": "SYNTHETIC fallback data (real MovieLens not found)",
+  "is_synthetic": true,
+  "saved_at": "2026-10-09 13:47:58",
+  "metrics": {
+    "train_rows_temporal": 31805,
+    "test_rows_temporal": 7931,
+    "train_rows_leave_one_out": 39136,
+    "test_rows_leave_one_out": 600,
+    "rmse_random_split": 0.9145730310495594,
+    "rmse_temporal_split": 0.9409819773256043,
+    "rmse_leave_one_out": 0.9162117033651602,
+    "rmse_per_user_holdout": 0.9073554200159551,
+    "rmse_gap_temporal_minus_random": 0.026408946276044842,
+    "leakage_random_split": 0.9786589215810078
+  }
+}

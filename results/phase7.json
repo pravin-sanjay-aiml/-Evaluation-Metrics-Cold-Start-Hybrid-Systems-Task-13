@@ -1,0 +1,34 @@
+{
+  "phase": "phase7",
+  "title": "Phase 7 - Hybrid systems",
+  "data_source": "SYNTHETIC fallback data (real MovieLens not found)",
+  "is_synthetic": true,
+  "saved_at": "2026-10-09 13:48:49",
+  "metrics": {
+    "best_alpha": 0.9,
+    "val_NDCG@10_at_best_alpha": 0.026203834035558978,
+    "val_NDCG@10_content_only_alpha0": 0.010799358767797298,
+    "val_NDCG@10_mf_only_alpha1": 0.01999479797307668,
+    "alpha_sweep_val_NDCG@10": {
+      "0.0": 0.010799358767797298,
+      "0.1": 0.017877317686680542,
+      "0.2": 0.02037760871066916,
+      "0.3": 0.021139257675015306,
+      "0.4": 0.021533080391735484,
+      "0.5": 0.022837496818200225,
+      "0.6": 0.022955322203070776,
+      "0.7": 0.024194183938742137,
+      "0.8": 0.02574814737339958,
+      "0.9": 0.026203834035558978,
+      "1.0": 0.01999479797307668
+    },
+    "test_NDCG@10_hybrid": 0.02741041776421084,
+    "test_NDCG@10_mf": 0.022952440000368612,
+    "test_NDCG@10_content": 0.014991761678240073,
+    "test_NDCG@10_cascade": 0.02965937842646142,
+    "cold_NDCG@10_pure_mf": 0.01643500605649754,
+    "cold_NDCG@10_switching": 0.009484069659562794,
+    "cold_NDCG@10_content": 0.009484069659562794,
+    "switching_threshold_N": 10
+  }
+}
